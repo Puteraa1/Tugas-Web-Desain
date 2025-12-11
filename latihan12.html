@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<div class="container">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#home">GudangCam</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<div class="container-fluid mt-3">
+  <h3>Selamat datang di GudangCam</h3>
+  <p>Tempat dimana anda dapat membeli kamera berkualitas</p>
+</div>
+
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-sm-4">
+      <h3>Kamera DSLR</h3>
+      <img src="gambar/600d.png" alt="Kamera DSLR" style="width: 80%">
+      <p>Rp. 5.000.000</p>
+      <p>Kamera Canon 600d</p>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+    Beli
+  </button>
+    </div>
+    <div class="col-sm-4">
+      <h3>Kamera Mirrorless</h3>
+      <img src="gambar/a74.png" alt="Kamera Mirrorless" style="width: 80%">
+      <p>Rp. 3.000.000</p>
+      <p>Kamera Sony A7 Mark 4</p>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+    Beli
+  </button>
+    </div>
+    <div class="col-sm-4">
+      <h3>Kamera Action</h3>
+      <img src="gambar/GoPro.png" alt="Kamera Action" style="width: 70%">
+      <p>Rp. 2.000.000</p>
+      <p>GoPro Hero 10</p>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+    Beli
+  </button>
+    </div>
+  </div>
+</div>
+
+<!-- Carousel -->
+<div class="container mt-5">
+  <div id="demo" class="carousel slide" data-bs-ride="carousel">
+    <!-- Indicators/dots -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+    </div>
+    
+    <!-- The slideshow/carousel -->
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="gambar/image1.png" alt="First Slide" class="d-block w-70">
+      </div>
+      <div class="carousel-item">
+        <img src="gambar/image1.png" alt="Second Slide" class="d-block w-70">
+      </div>
+      <div class="carousel-item">
+        <img src="gambar/image1.png" alt="Third Slide" class="d-block w-70">
+      </div>
+    </div>
+    
+    <!-- Left and right controls/icons -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h4 class="modal-title">TUNGGU</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        Yakin Mau Beli?
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Ya</button>
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Gajadi</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- Progress Bar -->
+<div class="container mt-5">
+  <h2>Progress Bar</h2>
+  <p>Data barang yang paling diminati</p>
+  <div class="progres mt-4">
+ 
+<div class="progress" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" style="width: 45%"> DSLR 45%</div>
+</div>
+<div class="progress mt-3" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 90%">Mirrorless 90%</div>
+</div>
+<div class="progress mt-3" role="progressbar" aria-label="Animated striped example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger" style="width: 75%">Action 75%</div>
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+  <p>&copy; 2025 Putra Inang S. Tugas Web Desain</p>
+</footer>
+
+</body>
+</html>
